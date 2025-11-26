@@ -54,6 +54,7 @@ public class SwitchProgram {
 
             System.out.println("Your result for Input=" + x + " is = " + result);
         }
+        scanner.close();
     }
 }
 
